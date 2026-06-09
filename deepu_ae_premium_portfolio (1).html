@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deepu AE | Creative Video Editor</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+font-family:'Poppins',sans-serif;
+background:#070707;
+color:white;
+overflow-x:hidden;
+}
+.hero{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+radial-gradient(circle at top,#7c3aed55,transparent 35%),
+radial-gradient(circle at bottom,#06b6d455,transparent 35%),
+#070707;
+}
+.hero h1{
+font-size:clamp(3rem,8vw,6rem);
+background:linear-gradient(90deg,#fff,#8b5cf6,#06b6d4);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+.hero p{
+max-width:700px;
+opacity:.85;
+margin-top:15px;
+}
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 28px;
+border-radius:50px;
+text-decoration:none;
+color:white;
+border:1px solid #ffffff33;
+backdrop-filter:blur(10px);
+}
+.section{
+max-width:1200px;
+margin:auto;
+padding:80px 20px;
+}
+.title{
+font-size:2rem;
+margin-bottom:25px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.card{
+background:#111;
+border:1px solid #222;
+padding:25px;
+border-radius:20px;
+transition:.3s;
+}
+.card:hover{
+transform:translateY(-6px);
+border-color:#8b5cf6;
+}
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:20px;
+}
+.work{
+height:220px;
+border-radius:20px;
+background:linear-gradient(135deg,#8b5cf6,#06b6d4);
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:1.2rem;
+font-weight:700;
+}
+.footer{
+text-align:center;
+padding:40px;
+border-top:1px solid #222;
+color:#aaa;
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+<h1>DEEPU AE</h1>
+<p>Creative Video Editor specializing in Reels, Shorts, Music Videos, Cinematic Edits & Motion Graphics.</p>
+<a class="btn" href="#portfolio">View Portfolio</a>
+</section>
+
+<section class="section">
+<h2 class="title">About Me</h2>
+<div class="card">
+I'm Deepu, a passionate editor using After Effects, CapCut and Alight Motion to create engaging social media content and cinematic edits that grab attention.
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Services</h2>
+<div class="grid">
+<div class="card">🎬 Instagram Reels Editing</div>
+<div class="card">📺 YouTube Shorts Editing</div>
+<div class="card">🎵 Music Video Editing</div>
+<div class="card">✨ Motion Graphics</div>
+<div class="card">🎥 Cinematic Edits</div>
+<div class="card">🔥 Viral Short Form Content</div>
+</div>
+</section>
+
+<section class="section" id="portfolio">
+<h2 class="title">Featured Work</h2>
+<div class="portfolio">
+<div class="work">Cinematic Edit</div>
+<div class="work">Music Video Edit</div>
+<div class="work">Client Project</div>
+<div class="work">Reel Edit</div>
+<div class="work">Motion Graphics</div>
+<div class="work">Short Form Content</div>
+</div>
+</section>
+
+<section class="section">
+<h2 class="title">Contact</h2>
+<div class="card">
+<p><strong>Email:</strong> shivkumarsonoftejpal@gmail.com</p>
+<p><strong>Phone:</strong> 8920901880</p>
+<p><strong>Instagram:</strong> @deepu___ae</p>
+</div>
+</section>
+
+<div class="footer">
+© Deepu AE • Video Editor Portfolio
+</div>
+
+</body>
+</html>
